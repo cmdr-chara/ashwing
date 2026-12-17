@@ -1,0 +1,12 @@
+{
+  "id": "fun-commands",
+  "name": "Fun Commands",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Classic text-flair slash commands ported from Vencord's moreCommands: /mock, /clap, /uwu, /lenny, /tableflip and /unflip.",
+  "permissions": [
+    "messages",
+    "storage"
+  ],
+  "settings": []
+}

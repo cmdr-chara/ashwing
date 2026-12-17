@@ -1,0 +1,15 @@
+{
+  "id": "destructive-action-guard",
+  "name": "Destructive Action Guard",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Blocks accidental destructive Discord REST actions such as deleting messages, channels, roles, webhooks or guilds.",
+  "hooks": [],
+  "settings": [],
+  "permissions": [
+    "discord",
+    "notifications",
+    "storage",
+    "ui"
+  ]
+}

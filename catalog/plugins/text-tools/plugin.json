@@ -1,0 +1,10 @@
+{
+  "id": "text-tools",
+  "name": "Text Tools",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Adds typed slash commands for text transforms and local notes.",
+  "hooks": ["gateway"],
+  "permissions": ["messages"],
+  "settings": []
+}

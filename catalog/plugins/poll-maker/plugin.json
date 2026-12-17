@@ -1,0 +1,11 @@
+{
+  "id": "poll-maker",
+  "name": "Poll Maker",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "/poll creates a reaction-style text poll: '/poll Question | option a | option b | …' produces a formatted message with letter or number emoji options others can vote on with reactions. Pure local text generation.",
+  "permissions": [
+    "messages"
+  ],
+  "settings": []
+}

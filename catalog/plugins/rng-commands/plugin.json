@@ -1,0 +1,11 @@
+{
+  "id": "rng-commands",
+  "name": "Random & Utility Commands",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Slash commands for randomness and small utilities: /roll dice, /coinflip, /choose between options, /uuid generator, /password generator, /rng number in range, /shrug and friends. All randomness is local.",
+  "permissions": [
+    "messages"
+  ],
+  "settings": []
+}

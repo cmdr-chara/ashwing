@@ -1,0 +1,10 @@
+{
+  "id": "time-tools",
+  "name": "Time Tools",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Adds slash commands for Discord timestamps and snowflake creation times.",
+  "hooks": ["gateway"],
+  "permissions": ["messages"],
+  "settings": []
+}

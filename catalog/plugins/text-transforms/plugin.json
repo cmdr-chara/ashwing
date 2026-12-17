@@ -1,0 +1,11 @@
+{
+  "id": "text-transforms",
+  "name": "Text Transforms",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Sixteen slash commands that transform text locally: reverse, fullwidth, small caps, upside down, bubbles, regional emojify, leet, zalgo, spaced, scrambled, strikethrough, superscript, alternating caps, camel/snake case and more. Pure string operations, no network.",
+  "permissions": [
+    "messages"
+  ],
+  "settings": []
+}

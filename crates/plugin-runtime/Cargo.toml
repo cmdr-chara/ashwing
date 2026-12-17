@@ -1,0 +1,29 @@
+[package]
+name = "phoenix-plugin-runtime"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rquickjs = "0.9"
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+wasmi = "2.0.6"
+libloading = "0.8"
+sha2 = "0.10"
+time = { version = "0.3", features = ["formatting"] }
+rusqlite = { version = "=0.32.1", features = ["bundled", "hooks"] }
+
+[target.'cfg(windows)'.dependencies]
+sys-locale = "0.3"
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_Security_Cryptography",
+    "Win32_System_ProcessStatus",
+    "Win32_System_Threading",
+] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+libc = "0.2"
+security-framework = "3"

@@ -1,0 +1,11 @@
+{
+  "id": "unit-convert",
+  "name": "Unit Converter",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "/convert converts between common units: length (km/mi/m/ft/cm/in), mass (kg/lb/g/oz), temperature (c/f/k), data (mb/gb/mib/gib) and speed (kmh/mph/ms/kn). Local math only.",
+  "permissions": [
+    "messages"
+  ],
+  "settings": []
+}

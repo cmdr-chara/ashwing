@@ -1,0 +1,15 @@
+{
+  "id": "rate-limit-guard",
+  "name": "Rate Limit Guard",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Counts Discord REST rate-limit responses and warns with retry-after timing without storing response bodies.",
+  "hooks": [],
+  "settings": [],
+  "permissions": [
+    "discord",
+    "notifications",
+    "storage",
+    "ui"
+  ]
+}
