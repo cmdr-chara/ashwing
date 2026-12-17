@@ -1,0 +1,27 @@
+{
+  "id": "unindent",
+  "name": "Unindent",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Strips common leading indentation from outgoing messages, so pasted or indented text does not accidentally render as a code block. Port of Vencord's Unindent.",
+  "permissions": [
+    "discord",
+    "storage"
+  ],
+  "settings": [
+    {
+      "key": "enabled",
+      "name": "Enable Unindent",
+      "description": "Remove shared leading whitespace from every line of outgoing messages.",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "keepInsideCodeBlocks",
+      "name": "Keep Inside Code Blocks",
+      "description": "Do not touch lines inside triple-backtick code blocks, where indentation is intentional.",
+      "type": "boolean",
+      "default": true
+    }
+  ]
+}

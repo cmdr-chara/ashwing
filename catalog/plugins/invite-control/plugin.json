@@ -1,0 +1,32 @@
+{
+  "id": "invite-control",
+  "name": "Invite Control",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Block inbound or outbound Discord invite links except invite codes you explicitly allow.",
+  "hooks": ["gateway", "http"],
+  "permissions": ["gateway", "messages", "storage"],
+  "settings": [
+    {
+      "key": "blockInbound",
+      "name": "Hide Inbound Invites",
+      "description": "Drop incoming messages containing Discord invite links.",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "blockOutbound",
+      "name": "Block Outbound Invites",
+      "description": "Cancel your own messages when they contain a Discord invite link.",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "allowedInvites",
+      "name": "Allowed Invite Codes",
+      "description": "Comma-separated invite codes that remain allowed, without discord.gg/ or URLs.",
+      "type": "string",
+      "default": ""
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "calc-command",
+  "name": "Calculator Command",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Adds a /calc slash command that evaluates arithmetic expressions locally — no network, no eval() of arbitrary code, a small safe expression parser.",
+  "permissions": [
+    "messages",
+    "storage"
+  ],
+  "settings": []
+}

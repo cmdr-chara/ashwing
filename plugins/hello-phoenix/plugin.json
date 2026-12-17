@@ -1,0 +1,49 @@
+{
+  "id": "hello-phoenix",
+  "name": "Hello Phoenix",
+  "version": "1.0.0",
+  "description": "Plugin di esempio per verificare il runtime QuickJS e il bus eventi.",
+  "entry": "index.js",
+  "hooks": [
+    "lifecycle",
+    "gateway"
+  ],
+  "tags": [
+    "Example",
+    "Network"
+  ],
+  "settings": [
+    {
+      "key": "log_connections",
+      "type": "boolean",
+      "name": "Log Connections",
+      "description": "Write a log line the first time Discord connects to a host.",
+      "default": true
+    },
+    {
+      "key": "count_events",
+      "type": "boolean",
+      "name": "Count Events",
+      "description": "Keep per-topic event counters in the plugin DataStore.",
+      "default": true
+    },
+    {
+      "key": "greeting",
+      "type": "string",
+      "name": "Greeting",
+      "description": "Text logged when the plugin starts.",
+      "default": "Hello from Phoenix"
+    },
+    {
+      "key": "max_hosts",
+      "type": "number",
+      "name": "Max Hosts",
+      "description": "How many distinct hosts to remember in the DataStore.",
+      "default": 50
+    }
+  ],
+  "permissions": [
+    "storage",
+    "gateway"
+  ]
+}

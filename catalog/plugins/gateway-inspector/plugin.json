@@ -1,0 +1,16 @@
+{
+  "id": "gateway-inspector",
+  "name": "Gateway Inspector",
+  "version": "1.3.0",
+  "entry": "index.js",
+  "description": "Logs gateway events with live dynamic switches, persistent per-event counters and native UI controls.",
+  "hooks": [
+    "gateway"
+  ],
+  "settings": [],
+  "permissions": [
+    "storage",
+    "gateway",
+    "ui"
+  ]
+}

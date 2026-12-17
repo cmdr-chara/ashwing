@@ -1,0 +1,11 @@
+{
+  "id": "markdown-wrap",
+  "name": "Markdown Wrap",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Slash commands that wrap text in Discord markdown: /spoiler hides everything behind spoiler bars, /quote formats as a block quote, /code wraps in a code block, /bold, /italic, /underline, /spoiler-each line-by-line. Local formatting only.",
+  "permissions": [
+    "messages"
+  ],
+  "settings": []
+}
