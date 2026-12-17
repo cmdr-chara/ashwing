@@ -1,0 +1,11 @@
+{
+  "id": "remind-me",
+  "name": "Remind Me",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Local reminders: /remind 10m stretch your legs schedules a reminder that appears as a local-only message in the channel when the time comes. Supports s/m/h/d units and /remindlist /remindcancel. Never sends anything to other people — reminders are visible only to you.",
+  "permissions": [
+    "messages"
+  ],
+  "settings": []
+}

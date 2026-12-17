@@ -1,0 +1,43 @@
+{
+  "id": "send-transforms",
+  "name": "Send Transforms",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Outgoing-message transforms in the spirit of Signature, ClearURLs and writeUpperCase: append a personal signature, strip URL tracking parameters (utm_*, fbclid, ref…) and optionally force case (upper/lower/random) on every message you send. All settings configurable.",
+  "permissions": [
+    "messages",
+    "storage"
+  ],
+  "settings": [
+    {
+      "key": "signature",
+      "type": "text",
+      "title": "Signature appended to messages (empty = off)",
+      "default": ""
+    },
+    {
+      "key": "signatureSeparator",
+      "type": "text",
+      "title": "Separator before signature",
+      "default": " "
+    },
+    {
+      "key": "stripTracking",
+      "type": "switch",
+      "title": "Strip URL tracking parameters",
+      "default": false
+    },
+    {
+      "key": "forceCase",
+      "type": "select",
+      "title": "Force case on outgoing text",
+      "options": [
+        { "value": "off", "label": "Off" },
+        { "value": "upper", "label": "UPPERCASE" },
+        { "value": "lower", "label": "lowercase" },
+        { "value": "random", "label": "rAnDoM" }
+      ],
+      "default": "off"
+    }
+  ]
+}

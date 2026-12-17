@@ -1,0 +1,25 @@
+{
+  "id": "read-receipt-control",
+  "name": "Read Receipt Control",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Suppress outbound message acknowledgement requests so channels stay unread until you allow receipts again.",
+  "hooks": ["http"],
+  "permissions": ["discord", "storage"],
+  "settings": [
+    {
+      "key": "blockAcks",
+      "name": "Suppress Read Receipts",
+      "description": "Drop POST requests to message and channel acknowledgement endpoints.",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "includeBulkAcks",
+      "name": "Include Bulk Acknowledgements",
+      "description": "Also drop acknowledgement requests under read-state endpoints.",
+      "type": "boolean",
+      "default": false
+    }
+  ]
+}

@@ -1,0 +1,963 @@
+{
+  "plugins": [
+    {
+      "id": "analytics-blocker",
+      "name": "Analytics Blocker",
+      "version": "1.0.0",
+      "description": "Blocks Discord science, tracking and metrics requests before they leave the client.",
+      "path": "catalog/plugins/analytics-blocker",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "discord",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "0e28192e20a5fb6e3fb1ede55f1806ea5689a4954db888bd25b1dda85f2c05fb",
+        "plugin.json": "456717ad079796d77aa8b6d3969548929f10c9962673d8ae3337c5cad54896d5"
+      }
+    },
+    {
+      "id": "attachment-guard",
+      "name": "Attachment Guard",
+      "version": "1.0.0",
+      "description": "Control multipart attachment uploads: block risky files or strip identifying filenames before upload.",
+      "path": "catalog/plugins/attachment-guard",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "discord",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "edbbf737604dc7055da2e1dcd5978b592ab476f28cf1c711b435801aa10275b3",
+        "plugin.json": "25964de82a8426e51ec7a57dcb44474521d9af72b27b53ace3ca1b128d5279ec"
+      }
+    },
+    {
+      "id": "calc-command",
+      "name": "Calculator Command",
+      "version": "1.0.0",
+      "description": "Adds a /calc slash command that evaluates arithmetic expressions locally — no network, no eval() of arbitrary code, a small safe expression parser.",
+      "path": "catalog/plugins/calc-command",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "44bd9328f3a21153ac4d1a7bd416fac30e4267d1594263e5a7db3b071bd2fa8c",
+        "plugin.json": "c4e69898d63c0779f21f57e69ec2931dab0e7cd9643d2d74107adea249f78a7d"
+      }
+    },
+    {
+      "id": "chat-games",
+      "name": "Chat Games",
+      "version": "1.0.0",
+      "description": "Local single-player games playable through slash commands: /hangman starts a classic hangman in the chat (visible only as command output), /typerace measures your typing speed on a random sentence, /guess is a number guessing game. Scores persist in plugin storage. Purely local entertainment, nothing is sent to anyone.",
+      "path": "catalog/plugins/chat-games",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "b7888de274b857ce308f1bf80c42449c7367ef2b4607ba4dd54463207daf80ae",
+        "plugin.json": "5ed23e6452e14627ea117433d023fb56082d3fe1481abd5958b378b63c454963"
+      }
+    },
+    {
+      "id": "color-utils",
+      "name": "Color Utilities",
+      "version": "1.0.0",
+      "description": "Slash commands for color work: /color converts a hex/rgb color into its swatch description (hex, rgb, hsl), /randomcolor picks one, /contrast computes WCAG contrast between two colors. All local.",
+      "path": "catalog/plugins/color-utils",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages"
+      ],
+      "sha256": {
+        "index.js": "d57ea5b62f6099a999b4a0215506088f1e0ce633e6e98810f4c8d1ae5d7e17e4",
+        "plugin.json": "108c902c8f0f371b76193a036a90bb0e2c758a2a25402ee4022bd20d0759924b"
+      }
+    },
+    {
+      "id": "command-guide",
+      "name": "Command Guide",
+      "version": "1.0.0",
+      "description": "Adds a local /commands guide that lists registered plugin slash commands and their usage.",
+      "path": "catalog/plugins/command-guide",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "commands",
+        "messages"
+      ],
+      "sha256": {
+        "index.js": "d0eaf43b510bcafa60a0c07e3b13f9c9df4fd078f1cf7a4834c14518c6415299",
+        "plugin.json": "5ecfdd493570612bda7fb3dec1434136bef52a0c69811dfcb15bccf36676fad9"
+      }
+    },
+    {
+      "id": "content-filter",
+      "name": "Content Filter",
+      "version": "1.0.0",
+      "description": "Drops inbound messages matching your blocked phrases or sender rules before the client renders them.",
+      "path": "catalog/plugins/content-filter",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "gateway",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "4eea39ee6ff176c4d04b490ab39f30fb7d2cb746530cc0f471b1c4ba90247713",
+        "plugin.json": "ae50c8236954eb03a8856d3a8a85a0418684d8dbb6c23388d2559fb397c5faeb"
+      }
+    },
+    {
+      "id": "custom-commands",
+      "name": "Custom Commands",
+      "version": "1.0.0",
+      "description": "Define your own text slash commands, Vencord-style. In settings, one per line: name=template. Templates may use $args (the whole argument string), $1..$9 (individual words) and \\n for newlines. Commands appear after restart or reload. Example: shrug=$args ¯\\\\_(ツ)_/¯",
+      "path": "catalog/plugins/custom-commands",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "394b39651586fba34d4115dc832bc152a87ad88a8e38ec8c289a35d82d8f367c",
+        "plugin.json": "b4f83584d375f76a5eada9b5f2edac663edf920ea809b94f6d37e3a3b541e8ce"
+      }
+    },
+    {
+      "id": "destructive-action-guard",
+      "name": "Destructive Action Guard",
+      "version": "1.0.0",
+      "description": "Blocks accidental destructive Discord REST actions such as deleting messages, channels, roles, webhooks or guilds.",
+      "path": "catalog/plugins/destructive-action-guard",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "discord",
+        "notifications",
+        "storage",
+        "ui"
+      ],
+      "sha256": {
+        "index.js": "a92174e9b5a538a3be7035b3f209ef7cf011d254c2452daa59abc2a3df949b14",
+        "plugin.json": "c4a833c1485d5cec907596b4b82956eda6e10f2411ba41ed58f83b839c2c5a45"
+      }
+    },
+    {
+      "id": "dev-utils",
+      "name": "Developer Utilities",
+      "version": "1.0.0",
+      "description": "Developer-oriented slash commands: /snowflake decodes a Discord snowflake into its timestamp and internals, /epoch shows the current unix time, /timestamp builds Discord timestamp markdown (<t:…:R> etc.), /json pretty-prints or validates JSON. All local.",
+      "path": "catalog/plugins/dev-utils",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages"
+      ],
+      "sha256": {
+        "index.js": "fab4444ccc70b07de744875235cf789182ba06cf5a2b210a94a6a206d3b40e56",
+        "plugin.json": "433ec1a75f9dce1a7819e265afeb6e4aca738c64ebdbd362ef0c3cb451bbf8d4"
+      }
+    },
+    {
+      "id": "embed-control",
+      "name": "Embed Control",
+      "version": "1.0.0",
+      "description": "Hide inbound embeds, attachments, or embed-only messages before they reach the client message store.",
+      "path": "catalog/plugins/embed-control",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "gateway",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "875cd4825e2762c1f6ed80152d99b5fe3d0589e9d1025deb63e14f1ba5759a23",
+        "plugin.json": "0ec6e603a2d57b789df197d27d129eaef2d6457240fad36298b8617da3d835b3"
+      }
+    },
+    {
+      "id": "emote-replacer",
+      "name": "Emote Replacer",
+      "version": "1.0.0",
+      "description": "Replaces classic text emoticons like :) and <3 with their Unicode equivalents as you send messages.",
+      "path": "catalog/plugins/emote-replacer",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "discord",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "56eaa6d96c44c7fe22868a07d70bf945a29d93b97cd49267cbf1673cf2025e79",
+        "plugin.json": "617d4bfadfc1bf5366cdcd7e5d5759be1a8b009b1ae352d6e12d9593571402e0"
+      }
+    },
+    {
+      "id": "encode-decode",
+      "name": "Encode & Decode Commands",
+      "version": "1.0.0",
+      "description": "Slash commands for encoding and decoding text locally: base64, hex, binary, URL encoding, morse code, ROT13, Atbash and number bases. Pure local transformations, no network.",
+      "path": "catalog/plugins/encode-decode",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages"
+      ],
+      "sha256": {
+        "index.js": "8f67881dbbe3c26e52b23d2863aea39b286b15a6b4c36cd1a182dd79e207eddf",
+        "plugin.json": "4dbd2cc1a7aabc6b526827145082d8d4ed7ff385c79ad05a7aecca5fbffb6318"
+      }
+    },
+    {
+      "id": "export-chat",
+      "name": "Export Chat",
+      "version": "1.0.0",
+      "description": "Export the recent messages of the current channel to your clipboard in markdown or plain text: /export 50 copies the last 50 locally-known messages. Reads only what is already in the client's local message store — no server requests, nothing uploaded.",
+      "path": "catalog/plugins/export-chat",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages"
+      ],
+      "sha256": {
+        "index.js": "39f3c4af541587ac5e8ac3cc7fcc9f0e36a8e49d74c1cdd9dbae7496952c2415",
+        "plugin.json": "1af8bb97bad09c2f3e74139630ef64924dd7af3dc99370f6b52fbf7963205212"
+      }
+    },
+    {
+      "id": "fun-commands",
+      "name": "Fun Commands",
+      "version": "1.0.0",
+      "description": "Classic text-flair slash commands ported from Vencord's moreCommands: /mock, /clap, /uwu, /lenny, /tableflip and /unflip.",
+      "path": "catalog/plugins/fun-commands",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "c1fad4b68d5606e09b418ce030c7d434e73fe4480d27c0cd05a03cbc8f627b91",
+        "plugin.json": "e186ffc2253e3ed6644b638595f605800500f0804ae957602763c808a5cc20f1"
+      }
+    },
+    {
+      "id": "gateway-inspector",
+      "name": "Gateway Inspector",
+      "version": "1.3.0",
+      "description": "Logs gateway events with live dynamic switches, persistent per-event counters and native UI controls.",
+      "path": "catalog/plugins/gateway-inspector",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "storage",
+        "gateway",
+        "ui"
+      ],
+      "sha256": {
+        "index.js": "b6c98cc773b2a403b3e0e86b34a94abfd2aaf1734ade339ed2812524c0c8203a",
+        "plugin.json": "61a3dfe0ed10bde9b167b536de4458d93860f1e4e92d610b39430fd5cdb82daa"
+      }
+    },
+    {
+      "id": "invisible-chat",
+      "name": "Invisible Chat",
+      "version": "1.0.0",
+      "description": "Hide a secret message inside an ordinary-looking message using zero-width characters, plus automatic decoding of hidden payloads in messages you receive (they appear as local system notes). Same steganography concept as classic chat mods; encoding is NOT encryption — treat it as obfuscation, not secrecy.",
+      "path": "catalog/plugins/invisible-chat",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages"
+      ],
+      "sha256": {
+        "index.js": "a4b5be0b7e0efe65542984827061b363b629f61cf483407dd3eb536b1a5f80d7",
+        "plugin.json": "1585b26f281ab4708c41ca56f573ba51b4f753978039f51549616339c45dca1f"
+      }
+    },
+    {
+      "id": "invite-control",
+      "name": "Invite Control",
+      "version": "1.0.0",
+      "description": "Block inbound or outbound Discord invite links except invite codes you explicitly allow.",
+      "path": "catalog/plugins/invite-control",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "gateway",
+        "messages",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "fa28165098669f810c107cd3fba4698c5d87127ecc700fe3d2c43144c48c05ea",
+        "plugin.json": "934e867eaf64c4310d2d41f4b3dd2a1f2866fdb5a07deda54d88474c4e46b3dc"
+      }
+    },
+    {
+      "id": "keyword-watch",
+      "name": "Keyword Watch",
+      "version": "1.1.0",
+      "description": "Log inbound messages matching your keywords, with optional notifications and per-keyword hit counters.",
+      "path": "catalog/plugins/keyword-watch",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "gateway",
+        "storage",
+        "notifications"
+      ],
+      "sha256": {
+        "index.js": "bb60f8fb590355f0baedbc70fdfcefc00257f65c4355ca9dbb08e469af87d633",
+        "plugin.json": "4e9c88a395a92bad14b9912e4cf06866fcde550df1d34739fa864ab8ad500c53"
+      }
+    },
+    {
+      "id": "link-cleaner",
+      "name": "Link Cleaner",
+      "version": "1.1.0",
+      "description": "Removes common tracking parameters from links before messages or edits leave the client.",
+      "path": "catalog/plugins/link-cleaner",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "83fca731b693238eba18b4eb0284485ccfd6191a6c36d931c4e2f9eccd06f788",
+        "plugin.json": "1b322a38c7b863c9c60ab867eb4edc82b066af64a3e67d1f1d78e47e86b1b7be"
+      }
+    },
+    {
+      "id": "markdown-tables",
+      "name": "Markdown Tables",
+      "version": "1.0.0",
+      "description": "Generate ASCII or Discord-markdown tables from rows, since Discord has no native table syntax: /table h1,h2 ; r1c1,r1c2 ; r2c1,r2c2. Columns separated by commas, rows by semicolons. Output is a code-block aligned table, readable on every client.",
+      "path": "catalog/plugins/markdown-tables",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages"
+      ],
+      "sha256": {
+        "index.js": "d1289d1a945e27d9d7c8f0238325948659400bfc6df47f80f380a9a486a4707f",
+        "plugin.json": "39fa7f9d25380b28d701355bd78eee3e608f9c5cc2318067310a4033625fba77"
+      }
+    },
+    {
+      "id": "markdown-wrap",
+      "name": "Markdown Wrap",
+      "version": "1.0.0",
+      "description": "Slash commands that wrap text in Discord markdown: /spoiler hides everything behind spoiler bars, /quote formats as a block quote, /code wraps in a code block, /bold, /italic, /underline, /spoiler-each line-by-line. Local formatting only.",
+      "path": "catalog/plugins/markdown-wrap",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages"
+      ],
+      "sha256": {
+        "index.js": "6f68043e2604ee5f0b59a44cd62eecee702dc113c75f3236a2fb03730fee66c4",
+        "plugin.json": "5dff1ba522203a751cc339b7eb321e6a9756c14ac4a9e570eab87ac16d403322"
+      }
+    },
+    {
+      "id": "mention-filter",
+      "name": "Mention Filter",
+      "version": "1.0.0",
+      "description": "Silence mass mentions by dropping inbound messages carrying @everyone or @here before the client renders them.",
+      "path": "catalog/plugins/mention-filter",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "gateway",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "dbccd1d659720b16ba142589226f701283157c47c6e644aa27d7c4aac6775a25",
+        "plugin.json": "a02ae24f60e3a591e8e5b241ddb58b4c292633d8d58aace89b337cb48143736f"
+      }
+    },
+    {
+      "id": "message-keeper",
+      "name": "Message Keeper",
+      "version": "1.0.0",
+      "description": "Preserve deleted messages locally and keep an offline edit-history trail with local-only notices.",
+      "path": "catalog/plugins/message-keeper",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "gateway",
+        "messages",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "20ed9c5fc9e41a2d9843cdc2f931d4c29119ded0d15cda982894376cc2d97b36",
+        "plugin.json": "d1a55893c1724a761477aa0dcb6f090cbef48d56e95c0af695d3f98b1acf26bd"
+      }
+    },
+    {
+      "id": "message-notes",
+      "name": "Message Notes",
+      "version": "1.0.0",
+      "description": "Attach private local notes to message IDs via /note commands: /note add, /note show, /note list, /note del. Notes live only in local plugin storage — nothing is sent anywhere.",
+      "path": "catalog/plugins/message-notes",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "4d2412dbc065375313f04aa0f0c1d0c853b557c6b9438017b3c26c2f955fdf01",
+        "plugin.json": "93ee482f61c337a65bdf02ed6509d77ceb4b251c490eae131d179399af620eb4"
+      }
+    },
+    {
+      "id": "no-typing",
+      "name": "No Typing Indicator",
+      "version": "1.0.0",
+      "description": "Suppresses outbound typing notifications: the client's typing requests are dropped before they reach the server, so others never see you typing. Toggleable in settings.",
+      "path": "catalog/plugins/no-typing",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "66ff2bcbec6d9cbd1dca5baacaa2459c01ff308b3ff79a69e08488da0283db32",
+        "plugin.json": "d7d1cb5d69bc4d69788d9436495054ab4d59cfb2d356a91c7dbcccf4b2930de4"
+      }
+    },
+    {
+      "id": "poll-maker",
+      "name": "Poll Maker",
+      "version": "1.0.0",
+      "description": "/poll creates a reaction-style text poll: '/poll Question | option a | option b | …' produces a formatted message with letter or number emoji options others can vote on with reactions. Pure local text generation.",
+      "path": "catalog/plugins/poll-maker",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages"
+      ],
+      "sha256": {
+        "index.js": "709470fabbacae7ed99227de2cbfc523b46482024bf124feb0da53ba0561f0ae",
+        "plugin.json": "49a92a8968895e0913c19e84690839ccbb5bab1e4cb57d4fd877c827bacfb9c4"
+      }
+    },
+    {
+      "id": "presence-controller",
+      "name": "Presence Controller",
+      "version": "1.0.0",
+      "description": "Rewrite, strip or drop outgoing presence updates before they leave the client.",
+      "path": "catalog/plugins/presence-controller",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "gateway-send",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "fe729a0a220f0b85649d81798f6707820ced5fb43a9a1933a26d08367688dad8",
+        "plugin.json": "4e51b83999ca589e3183533c5775d8cfa23be0abaff7bd6bce4776a30b1d01ae"
+      }
+    },
+    {
+      "id": "privacy-tweaks",
+      "name": "Privacy Tweaks",
+      "version": "1.0.1",
+      "description": "Hide typing indicators and presence noise by dropping inbound gateway events before the client sees them.",
+      "path": "catalog/plugins/privacy-tweaks",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "gateway"
+      ],
+      "sha256": {
+        "index.js": "66c42d8c34e22dc7ec3a1d96553f8596d0d87ad457133bc43525dca7d54fb9e1",
+        "plugin.json": "cdad4340384603110474b82fc8f754beb1c5a76978f68acec7de8fcc29dd6b56"
+      }
+    },
+    {
+      "id": "rate-limit-guard",
+      "name": "Rate Limit Guard",
+      "version": "1.0.0",
+      "description": "Counts Discord REST rate-limit responses and warns with retry-after timing without storing response bodies.",
+      "path": "catalog/plugins/rate-limit-guard",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "discord",
+        "notifications",
+        "storage",
+        "ui"
+      ],
+      "sha256": {
+        "index.js": "e46e4439e683c09aeac35f9965e898959831530adce489182232076e6db8b56d",
+        "plugin.json": "d5b759a1183fabb294c7ca02fb9907976fbd3f1c0b510e683e34eba9abce1247"
+      }
+    },
+    {
+      "id": "reaction-controller",
+      "name": "Reaction Controller",
+      "version": "1.0.0",
+      "description": "Suppress outgoing reaction requests or hide inbound reaction updates.",
+      "path": "catalog/plugins/reaction-controller",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "gateway",
+        "discord"
+      ],
+      "sha256": {
+        "index.js": "cc1251f57028a8ead2768f8d01feb689454bad43140632ece7510a58cd5ba986",
+        "plugin.json": "1dd29abd79a373e05ae9a0a08b8e14158d844c670e3ff050704510878adbc133"
+      }
+    },
+    {
+      "id": "read-receipt-control",
+      "name": "Read Receipt Control",
+      "version": "1.0.0",
+      "description": "Suppress outbound message acknowledgement requests so channels stay unread until you allow receipts again.",
+      "path": "catalog/plugins/read-receipt-control",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "discord",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "e95ef99bb927adff54d20d0fb561f089fe823b1072638c8c9982546da8af19b4",
+        "plugin.json": "3122c5b929dbd5b1482e92c1e59004a0cf6493468d655ec90c1e45dabfee07f4"
+      }
+    },
+    {
+      "id": "remind-me",
+      "name": "Remind Me",
+      "version": "1.0.0",
+      "description": "Local reminders: /remind 10m stretch your legs schedules a reminder that appears as a local-only message in the channel when the time comes. Supports s/m/h/d units and /remindlist /remindcancel. Never sends anything to other people — reminders are visible only to you.",
+      "path": "catalog/plugins/remind-me",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages"
+      ],
+      "sha256": {
+        "index.js": "0518be34852ae2bf1a4d07e87944463e6f397a7eac43e6d52c489a4705986362",
+        "plugin.json": "99d6d352156f36eb4d17e3f57a97f19b26a519db91fcccff8f46e2fbdbe525ee"
+      }
+    },
+    {
+      "id": "rng-commands",
+      "name": "Random & Utility Commands",
+      "version": "1.0.0",
+      "description": "Slash commands for randomness and small utilities: /roll dice, /coinflip, /choose between options, /uuid generator, /password generator, /rng number in range, /shrug and friends. All randomness is local.",
+      "path": "catalog/plugins/rng-commands",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages"
+      ],
+      "sha256": {
+        "index.js": "60b446e6a3efcf214b2df38558b1a02817ba5af714330a102871929976b57660",
+        "plugin.json": "8d34a93baa8d6083a287040859a3329a312d3fd8f6b38d5d5f57a8534f5c29df"
+      }
+    },
+    {
+      "id": "sed-edit",
+      "name": "Sed Edit",
+      "version": "1.0.0",
+      "description": "Classic sed-style regex substitution as a command: /sed s/old/new/flags <text> applies the substitution and returns the result. Supports s/pattern/replacement/ with i and g flags. Useful as a quick fixer or transformer.",
+      "path": "catalog/plugins/sed-edit",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages"
+      ],
+      "sha256": {
+        "index.js": "838a5b06c40d184c92853dd7a14833cdb991615de2e11aea03086baedd4ce95e",
+        "plugin.json": "214cfc6c6e7e0978edc0428e0dfcb9e8d354a47ffe73b61992b0607511d400d1"
+      }
+    },
+    {
+      "id": "send-delay-guard",
+      "name": "Send Delay Guard",
+      "version": "1.0.0",
+      "description": "Blocks accidental rapid-fire or duplicate messages in the same channel.",
+      "path": "catalog/plugins/send-delay-guard",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "080a300d36f34d63314013d21dea2c8895296e90039f0617dd1c8be10e4da7af",
+        "plugin.json": "ba4c88f7e806553ce659d61461dc405d30181bb1b6d39052b1bedf0ceef90f66"
+      }
+    },
+    {
+      "id": "send-guard",
+      "name": "Send Guard",
+      "version": "1.1.0",
+      "description": "Trim outgoing messages and edits, block empty content or mass mentions, and suppress typing indicators.",
+      "path": "catalog/plugins/send-guard",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "discord",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "df14966d1b670a1357f4279a036e414e41176422549cb0fdfa7b789ea5f6b3c7",
+        "plugin.json": "f4ce2e88068466e0e87d3586246992420aff247d027999c867056ae441363f3a"
+      }
+    },
+    {
+      "id": "send-transforms",
+      "name": "Send Transforms",
+      "version": "1.0.0",
+      "description": "Outgoing-message transforms in the spirit of Signature, ClearURLs and writeUpperCase: append a personal signature, strip URL tracking parameters (utm_*, fbclid, ref…) and optionally force case (upper/lower/random) on every message you send. All settings configurable.",
+      "path": "catalog/plugins/send-transforms",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "d784da54e3ddcbf1a60042646cb48bff9ac92c5469b111e8a7958735207d1e24",
+        "plugin.json": "77a585af76c86f9b522eb13c120c23c2ba3adff326e26912266299b114ffa137"
+      }
+    },
+    {
+      "id": "streaks",
+      "name": "Streaks",
+      "version": "1.0.0",
+      "description": "Personal habit streaks tracked locally: /streak did <name> marks a daily habit done, /streak shows your current streaks with fire counts. Data lives in plugin storage only.",
+      "path": "catalog/plugins/streaks",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "47e3b709c962c6f7afa89321ac56627f3d88077c4b2846a818e7cbf87a406696",
+        "plugin.json": "70786750fdff63d51091faf7eb0e01f17f61c434f05b9138c353035b6b73d2bd"
+      }
+    },
+    {
+      "id": "text-replace",
+      "name": "Text Replace",
+      "version": "1.0.0",
+      "description": "User-defined replacement rules applied to outgoing and incoming messages, like Vencord's TextReplace. Rules use a simple syntax, one per line: /regex/flags=replacement or plain=replacement.",
+      "path": "catalog/plugins/text-replace",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "discord",
+        "gateway",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "cbecfdc23fee7f99581ef3cb8bff42f7365b6450376a851b00f491785e2270e7",
+        "plugin.json": "b3b26c822a027c02fd35cdf652b17f018cee7d2292b22c2f5fb62e807eec617f"
+      }
+    },
+    {
+      "id": "text-stats",
+      "name": "Text Statistics",
+      "version": "1.0.0",
+      "description": "/count gives character, word, line and byte statistics for any text; /wc alias included. Local analysis only.",
+      "path": "catalog/plugins/text-stats",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages"
+      ],
+      "sha256": {
+        "index.js": "25ed9e9b3f22db580150d2192aea4f511273aeae8c8570ecb4882b2e6ec102a4",
+        "plugin.json": "5aeb24a9a25ecb4da5571d7e1daa9042d363b814dd26637b2e48d0d560885a80"
+      }
+    },
+    {
+      "id": "text-tools",
+      "name": "Text Tools",
+      "version": "1.0.0",
+      "description": "Adds typed slash commands for text transforms and local notes.",
+      "path": "catalog/plugins/text-tools",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages"
+      ],
+      "sha256": {
+        "index.js": "9853f35a4c29e92318e89c3ca693acc7dcd84013d8643110aab4bac328bce6b6",
+        "plugin.json": "282b01e91e10bad8d9b3e152a0d79bf5199043810a221e005cb142ae02af1dd9"
+      }
+    },
+    {
+      "id": "text-transforms",
+      "name": "Text Transforms",
+      "version": "1.0.0",
+      "description": "Sixteen slash commands that transform text locally: reverse, fullwidth, small caps, upside down, bubbles, regional emojify, leet, zalgo, spaced, scrambled, strikethrough, superscript, alternating caps, camel/snake case and more. Pure string operations, no network.",
+      "path": "catalog/plugins/text-transforms",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages"
+      ],
+      "sha256": {
+        "index.js": "2d961c89d79d7e58a1910c15db78bcacd17a50d60904cbefa9f3ac7bc4c73bcb",
+        "plugin.json": "9db5237048385652bf042213a048af87a719ad7ebb33310c1140832e9edb95b9"
+      }
+    },
+    {
+      "id": "time-tools",
+      "name": "Time Tools",
+      "version": "1.0.0",
+      "description": "Adds slash commands for Discord timestamps and snowflake creation times.",
+      "path": "catalog/plugins/time-tools",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages"
+      ],
+      "sha256": {
+        "index.js": "c1bd07f8f333a0f288da82a5d4adce977e45a4ebfe655ffc69c65326d14d7050",
+        "plugin.json": "b4d9d7e7e3c459416b5296b00d92f0e29048ff543b515a1612d89fe25a86a87e"
+      }
+    },
+    {
+      "id": "timezones",
+      "name": "Timezones",
+      "version": "1.0.0",
+      "description": "Time conversion utilities: /time shows the current time in common zones or in one you name (IANA like Europe/Rome, America/New_York), /tzconvert 18:30 Europe/Rome America/New_York converts a clock time across zones. Pure local Intl data, no network.",
+      "path": "catalog/plugins/timezones",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages"
+      ],
+      "sha256": {
+        "index.js": "27e7caaeb414e28061848d21c96741f1f905f5777b984001590f4daa740a8513",
+        "plugin.json": "a6afe97280e48d1cde58fbd9bc39a91d6aa155eb1d8e8d9910f89a75e4283a67"
+      }
+    },
+    {
+      "id": "tone-indicators",
+      "name": "Tone Indicators",
+      "version": "1.0.0",
+      "description": "Tone indicator utilities: /tone lists all common indicators (/s /j /hj /srs /gen…), /tone <tag> explains one, /tonify <text> <tag> appends an indicator to your text. Pure text utilities.",
+      "path": "catalog/plugins/tone-indicators",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages"
+      ],
+      "sha256": {
+        "index.js": "4ecc00f71adfeea6045327b832d4ca092ffb23b6ef41d98df63d33cb31c7d52f",
+        "plugin.json": "bdad495602641dc99221ce05d761cbb2468620a2bfdff680fbecf6ed1b9a2c0c"
+      }
+    },
+    {
+      "id": "translate-command",
+      "name": "Translate Command",
+      "version": "1.0.0",
+      "description": "Adds a /translate slash command translating text with Google Translate's public endpoint, inspired by Vencord's Translate.",
+      "path": "catalog/plugins/translate-command",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "http",
+        "messages",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "9569a5235949a99777e7ffe2c1049a6fb1c48e9564f9edeebab9ca14784fc7d7",
+        "plugin.json": "dbbb76093b0ce9ce5cafbbe02071aea2a6daea3966d8530f661c757a9c7e1061"
+      }
+    },
+    {
+      "id": "unindent",
+      "name": "Unindent",
+      "version": "1.0.0",
+      "description": "Strips common leading indentation from outgoing messages, so pasted or indented text does not accidentally render as a code block. Port of Vencord's Unindent.",
+      "path": "catalog/plugins/unindent",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "discord",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "5475ef7d5fde1d7b4ec212236c19d33963fddcbe279da92901340bf8bbe3e3a7",
+        "plugin.json": "a423e3d6f3b482b6957856bc1d10fb44c749e1757754a158873d8b5310da2a3b"
+      }
+    },
+    {
+      "id": "unit-convert",
+      "name": "Unit Converter",
+      "version": "1.0.0",
+      "description": "/convert converts between common units: length (km/mi/m/ft/cm/in), mass (kg/lb/g/oz), temperature (c/f/k), data (mb/gb/mib/gib) and speed (kmh/mph/ms/kn). Local math only.",
+      "path": "catalog/plugins/unit-convert",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "messages"
+      ],
+      "sha256": {
+        "index.js": "411a2af039f7732112fe1c8da91558eb86c952a2fac992d9b9a4bf4bf8d7f4d9",
+        "plugin.json": "2aa92adbc727f29405ff89b86157051c774c65a2540765b900c9fa1732eff0ff"
+      }
+    },
+    {
+      "id": "voice-controller",
+      "name": "Voice Controller",
+      "version": "1.0.0",
+      "description": "Force voice privacy flags or suppress outgoing voice state updates.",
+      "path": "catalog/plugins/voice-controller",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "gateway-send"
+      ],
+      "sha256": {
+        "index.js": "130aa4bff53131eceeb20ece88e403f21a823778e76677b1525fde43d56e0dc5",
+        "plugin.json": "ebc5f5a9e8ba86fc0f35c43d4227b2247731da651484d4145c1c069b1ea07fc9"
+      }
+    },
+    {
+      "id": "zalgo-defence",
+      "name": "Zalgo Defence",
+      "version": "1.0.0",
+      "description": "Strips zalgo text (excessive Unicode combining marks) from incoming messages before the client renders them.",
+      "path": "catalog/plugins/zalgo-defence",
+      "files": [
+        "index.js",
+        "plugin.json"
+      ],
+      "permissions": [
+        "gateway",
+        "storage"
+      ],
+      "sha256": {
+        "index.js": "bbc489078b1365b2c33f99dfe1f8fccddb1be6479005e4dddb6340154feb7089",
+        "plugin.json": "24d04e5d2feaa2dcafdac927f541372bd1517191d91ae7893b6dd9539de69a6f"
+      }
+    }
+  ]
+}

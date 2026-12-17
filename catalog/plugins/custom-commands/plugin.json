@@ -1,0 +1,19 @@
+{
+  "id": "custom-commands",
+  "name": "Custom Commands",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Define your own text slash commands, Vencord-style. In settings, one per line: name=template. Templates may use $args (the whole argument string), $1..$9 (individual words) and \\n for newlines. Commands appear after restart or reload. Example: shrug=$args ¯\\\\_(ツ)_/¯",
+  "permissions": [
+    "messages",
+    "storage"
+  ],
+  "settings": [
+    {
+      "key": "definitions",
+      "type": "text",
+      "title": "Command definitions, one per line: name=template",
+      "default": "shrug=$args ¯\\_(ツ)_/¯\ntableflip=(╯°□°）╯︵ ┻━┻\nunflip=┬─┬ノ( º _ ºノ) $args"
+    }
+  ]
+}

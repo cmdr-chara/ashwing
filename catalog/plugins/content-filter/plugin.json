@@ -1,0 +1,51 @@
+{
+  "id": "content-filter",
+  "name": "Content Filter",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Drops inbound messages matching your blocked phrases or sender rules before the client renders them.",
+  "hooks": [
+    "gateway"
+  ],
+  "permissions": [
+    "gateway",
+    "storage"
+  ],
+  "settings": [
+    {
+      "key": "blockedPhrases",
+      "name": "Blocked Phrases",
+      "description": "Comma-separated words or phrases, matched case-insensitively.",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "key": "dropBots",
+      "name": "Drop Bot Messages",
+      "description": "Hide messages authored by bot accounts.",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "dropWebhooks",
+      "name": "Drop Webhook Messages",
+      "description": "Hide messages carrying a webhook id.",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "blockedUserIds",
+      "name": "Blocked User IDs",
+      "description": "Comma-separated author snowflake IDs whose messages are hidden.",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "key": "blockedChannelIds",
+      "name": "Blocked Channel IDs",
+      "description": "Comma-separated channel snowflake IDs whose messages are hidden.",
+      "type": "string",
+      "default": ""
+    }
+  ]
+}

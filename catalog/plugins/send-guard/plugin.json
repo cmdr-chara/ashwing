@@ -1,0 +1,39 @@
+{
+  "id": "send-guard",
+  "name": "Send Guard",
+  "version": "1.1.0",
+  "entry": "index.js",
+  "description": "Trim outgoing messages and edits, block empty content or mass mentions, and suppress typing indicators.",
+  "hooks": ["http"],
+  "permissions": ["discord", "storage"],
+  "settings": [
+    {
+      "key": "trimMessages",
+      "name": "Trim Messages",
+      "description": "Remove leading and trailing whitespace before a message is sent.",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "blockEmpty",
+      "name": "Block Empty Messages",
+      "description": "Cancel messages whose content becomes empty after trimming.",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "blockMassMentions",
+      "name": "Block Mass Mentions",
+      "description": "Cancel outgoing messages containing @everyone or @here.",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "hideTyping",
+      "name": "Hide Typing Indicators",
+      "description": "Cancel outgoing typing indicator requests before they reach Discord.",
+      "type": "boolean",
+      "default": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "chat-games",
+  "name": "Chat Games",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Local single-player games playable through slash commands: /hangman starts a classic hangman in the chat (visible only as command output), /typerace measures your typing speed on a random sentence, /guess is a number guessing game. Scores persist in plugin storage. Purely local entertainment, nothing is sent to anyone.",
+  "permissions": [
+    "messages",
+    "storage"
+  ],
+  "settings": []
+}

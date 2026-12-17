@@ -1,0 +1,11 @@
+{
+  "id": "dev-utils",
+  "name": "Developer Utilities",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Developer-oriented slash commands: /snowflake decodes a Discord snowflake into its timestamp and internals, /epoch shows the current unix time, /timestamp builds Discord timestamp markdown (<t:…:R> etc.), /json pretty-prints or validates JSON. All local.",
+  "permissions": [
+    "messages"
+  ],
+  "settings": []
+}

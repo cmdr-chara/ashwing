@@ -1,0 +1,18 @@
+{
+  "id": "invisible-chat",
+  "name": "Invisible Chat",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Hide a secret message inside an ordinary-looking message using zero-width characters, plus automatic decoding of hidden payloads in messages you receive (they appear as local system notes). Same steganography concept as classic chat mods; encoding is NOT encryption — treat it as obfuscation, not secrecy.",
+  "permissions": [
+    "messages"
+  ],
+  "settings": [
+    {
+      "key": "autoReveal",
+      "type": "switch",
+      "title": "Reveal hidden payloads in incoming messages locally",
+      "default": true
+    }
+  ]
+}

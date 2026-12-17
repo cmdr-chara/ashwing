@@ -1,0 +1,32 @@
+{
+  "id": "message-keeper",
+  "name": "Message Keeper",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Preserve deleted messages locally and keep an offline edit-history trail with local-only notices.",
+  "hooks": ["gateway"],
+  "permissions": ["gateway", "messages", "storage"],
+  "settings": [
+    {
+      "key": "keepDeleted",
+      "name": "Keep Deleted Messages",
+      "description": "Drop message deletion events so cached messages stay visible in this client.",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "deletionNotices",
+      "name": "Deletion Notices",
+      "description": "Queue a local-only notice when a cached message deletion is hidden.",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "editHistory",
+      "name": "Edit History Notices",
+      "description": "Queue a local-only notice with the previous text when a cached message is edited.",
+      "type": "boolean",
+      "default": true
+    }
+  ]
+}
