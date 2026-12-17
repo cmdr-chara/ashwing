@@ -1,0 +1,35 @@
+{
+  "id": "text-replace",
+  "name": "Text Replace",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "User-defined replacement rules applied to outgoing and incoming messages, like Vencord's TextReplace. Rules use a simple syntax, one per line: /regex/flags=replacement or plain=replacement.",
+  "permissions": [
+    "discord",
+    "gateway",
+    "storage"
+  ],
+  "settings": [
+    {
+      "key": "outboundRules",
+      "name": "Outbound Rules",
+      "description": "One rule per line: /pattern/flags=replacement for regex, or plain=replacement for literal text. Applied to messages you send.",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "key": "inboundRules",
+      "name": "Inbound Rules",
+      "description": "Same syntax, applied to messages you receive before they render.",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "key": "applyToEdits",
+      "name": "Apply To Edits",
+      "description": "Also apply outbound rules when you edit a message.",
+      "type": "boolean",
+      "default": true
+    }
+  ]
+}

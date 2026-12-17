@@ -1,0 +1,33 @@
+/**
+ * @name Ember Rose
+ * @description Warm dark theme with rose ember accents. Original Phoenix theme.
+ * @author Phoenix
+ * @version 1.0.0
+ */
+:root {
+  --background-base-lowest: #160f12;
+  --background-base-low: #1e1418;
+  --background-base-lower: #261920;
+  --background-base-high: #2f2029;
+  --background-base-higher: #382732;
+  --background-base-highest: #422e3b;
+  --background-surface-high: #2f2029;
+  --background-mod-subtle: #2f202980;
+  --background-mod-strong: #422e3b80;
+  --text-default: #f0dde3;
+  --text-muted: #b4929e;
+  --text-subtle: #8f6f7c;
+  --text-strong: #fdf2f5;
+  --text-heading: #fdf2f5;
+  --interactive-normal: #c9a5b3;
+  --interactive-hover: #f0dde3;
+  --interactive-active: #fdf2f5;
+  --interactive-muted: #6e5260;
+  --border-subtle: #382732;
+  --border-strong: #422e3b;
+  --brand-500: #ff5c8a;
+  --brand-260: #ffc2d4;
+  --status-positive: #3ba55d;
+  --status-danger: #ed4245;
+  --status-warning: #faa81a;
+}

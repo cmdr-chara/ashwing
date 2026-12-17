@@ -1,0 +1,11 @@
+{
+  "id": "encode-decode",
+  "name": "Encode & Decode Commands",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Slash commands for encoding and decoding text locally: base64, hex, binary, URL encoding, morse code, ROT13, Atbash and number bases. Pure local transformations, no network.",
+  "permissions": [
+    "messages"
+  ],
+  "settings": []
+}

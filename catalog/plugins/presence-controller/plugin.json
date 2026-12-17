@@ -1,0 +1,39 @@
+{
+  "id": "presence-controller",
+  "name": "Presence Controller",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Rewrite, strip or drop outgoing presence updates before they leave the client.",
+  "hooks": ["gateway"],
+  "permissions": ["gateway-send", "storage"],
+  "settings": [
+    {
+      "key": "mode",
+      "name": "Presence Mode",
+      "description": "Force every outgoing presence update to this status.",
+      "type": "select",
+      "default": "unchanged",
+      "options": [
+        { "label": "Unchanged", "value": "unchanged" },
+        { "label": "Online", "value": "online" },
+        { "label": "Idle", "value": "idle" },
+        { "label": "Do Not Disturb", "value": "dnd" },
+        { "label": "Invisible", "value": "invisible" }
+      ]
+    },
+    {
+      "key": "stripActivities",
+      "name": "Strip Activities",
+      "description": "Remove game, Spotify and custom activities from outgoing presence updates.",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "dropPresence",
+      "name": "Drop Presence Updates",
+      "description": "Do not send presence updates at all. Identify and resume session authentication is never exposed or affected.",
+      "type": "boolean",
+      "default": false
+    }
+  ]
+}

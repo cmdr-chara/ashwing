@@ -1,0 +1,18 @@
+{
+  "id": "command-guide",
+  "name": "Command Guide",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Adds a local /commands guide that lists registered plugin slash commands and their usage.",
+  "hooks": ["http"],
+  "permissions": ["commands", "messages"],
+  "settings": [
+    {
+      "key": "maximumRows",
+      "name": "Maximum Rows",
+      "description": "Maximum number of commands shown in one local guide response.",
+      "type": "number",
+      "default": 12
+    }
+  ]
+}

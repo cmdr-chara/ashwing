@@ -1,0 +1,18 @@
+{
+  "id": "timezones",
+  "name": "Timezones",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Time conversion utilities: /time shows the current time in common zones or in one you name (IANA like Europe/Rome, America/New_York), /tzconvert 18:30 Europe/Rome America/New_York converts a clock time across zones. Pure local Intl data, no network.",
+  "permissions": [
+    "messages"
+  ],
+  "settings": [
+    {
+      "key": "favoriteZones",
+      "type": "string",
+      "title": "Zones shown by bare /time, comma-separated IANA names",
+      "default": "Europe/Rome,Europe/London,America/New_York,America/Los_Angeles,Asia/Tokyo,UTC"
+    }
+  ]
+}

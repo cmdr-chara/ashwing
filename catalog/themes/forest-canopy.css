@@ -1,0 +1,33 @@
+/**
+ * @name Forest Canopy
+ * @description Deep green dark theme inspired by a night forest. Original Phoenix theme.
+ * @author Phoenix
+ * @version 1.0.0
+ */
+:root {
+  --background-base-lowest: #0c130e;
+  --background-base-low: #111a14;
+  --background-base-lower: #16221a;
+  --background-base-high: #1c2c22;
+  --background-base-higher: #22352a;
+  --background-base-highest: #294033;
+  --background-surface-high: #1c2c22;
+  --background-mod-subtle: #1c2c2280;
+  --background-mod-strong: #29403380;
+  --text-default: #d8ecd9;
+  --text-muted: #8fae94;
+  --text-subtle: #6f8c75;
+  --text-strong: #f2fbf3;
+  --text-heading: #f2fbf3;
+  --interactive-normal: #a3c2aa;
+  --interactive-hover: #d8ecd9;
+  --interactive-active: #f2fbf3;
+  --interactive-muted: #4f6a56;
+  --border-subtle: #22352a;
+  --border-strong: #294033;
+  --brand-500: #46c46f;
+  --brand-260: #b8ecc8;
+  --status-positive: #3ba55d;
+  --status-danger: #ed4245;
+  --status-warning: #faa81a;
+}

@@ -1,0 +1,33 @@
+/**
+ * @name Midnight Azure
+ * @description Deep blue-tinted dark theme with azure accents. Original Phoenix theme.
+ * @author Phoenix
+ * @version 1.0.0
+ */
+:root {
+  --background-base-lowest: #0b1220;
+  --background-base-low: #101a2e;
+  --background-base-lower: #14213a;
+  --background-base-high: #1b2b4a;
+  --background-base-higher: #22355a;
+  --background-base-highest: #2a4068;
+  --background-surface-high: #1b2b4a;
+  --background-mod-subtle: #1b2b4a80;
+  --background-mod-strong: #2a406880;
+  --text-default: #d7e3f4;
+  --text-muted: #8fa3c4;
+  --text-subtle: #6b80a3;
+  --text-strong: #f0f6ff;
+  --text-heading: #f0f6ff;
+  --interactive-normal: #a8bdd9;
+  --interactive-hover: #d7e3f4;
+  --interactive-active: #f0f6ff;
+  --interactive-muted: #55688a;
+  --border-subtle: #22355a;
+  --border-strong: #2a4068;
+  --brand-500: #4a8dff;
+  --brand-260: #b8d1ff;
+  --status-positive: #3ba55d;
+  --status-danger: #ed4245;
+  --status-warning: #faa81a;
+}

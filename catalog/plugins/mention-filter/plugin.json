@@ -1,0 +1,25 @@
+{
+  "id": "mention-filter",
+  "name": "Mention Filter",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Silence mass mentions by dropping inbound messages carrying @everyone or @here before the client renders them.",
+  "hooks": ["gateway"],
+  "permissions": ["gateway", "storage"],
+  "settings": [
+    {
+      "key": "dropEveryone",
+      "name": "Drop @everyone Messages",
+      "description": "Never render messages containing @everyone.",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "dropHere",
+      "name": "Drop @here Messages",
+      "description": "Never render messages containing @here.",
+      "type": "boolean",
+      "default": false
+    }
+  ]
+}

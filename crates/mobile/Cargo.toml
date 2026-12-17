@@ -1,0 +1,12 @@
+[package]
+name = "phoenix-mobile"
+description = "Android APK and iOS IPA inspection primitives for Phoenix patcher"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+crc32fast = "1"
+flate2 = "1"
+memchr.workspace = true
+thiserror.workspace = true

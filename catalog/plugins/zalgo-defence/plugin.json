@@ -1,0 +1,37 @@
+{
+  "id": "zalgo-defence",
+  "name": "Zalgo Defence",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Strips zalgo text (excessive Unicode combining marks) from incoming messages before the client renders them.",
+  "hooks": [
+    "gateway"
+  ],
+  "permissions": [
+    "gateway",
+    "storage"
+  ],
+  "settings": [
+    {
+      "key": "enabled",
+      "name": "Enable Stripping",
+      "description": "Clean zalgo out of inbound messages.",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "maxCombining",
+      "name": "Max Combining Marks Per Char",
+      "description": "Combining marks above this count on a single character are removed. Legitimate scripts rarely exceed two.",
+      "type": "string",
+      "default": "3"
+    },
+    {
+      "key": "logCleaned",
+      "name": "Log Cleaned Messages",
+      "description": "Write a log line each time a message is cleaned.",
+      "type": "boolean",
+      "default": false
+    }
+  ]
+}

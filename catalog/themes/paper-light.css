@@ -1,0 +1,28 @@
+/**
+ * @name Paper Light
+ * @description Soft warm light theme, low glare. Original Phoenix theme.
+ * @author Phoenix
+ * @version 1.0.0
+ */
+.theme-light, :root {
+  --background-base-lowest: #d8d2c8;
+  --background-base-low: #e6e1d8;
+  --background-base-lower: #efeae2;
+  --background-base-high: #f7f3ec;
+  --background-base-higher: #ffffff;
+  --background-base-highest: #ffffff;
+  --background-surface-high: #f7f3ec;
+  --text-default: #2e2a24;
+  --text-muted: #6b6459;
+  --text-subtle: #8a8275;
+  --text-strong: #1a1712;
+  --text-heading: #1a1712;
+  --interactive-normal: #4a443b;
+  --interactive-hover: #2e2a24;
+  --interactive-active: #1a1712;
+  --interactive-muted: #a39a8a;
+  --border-subtle: #d0c9bc;
+  --border-strong: #bcb4a4;
+  --brand-500: #5865f2;
+  --brand-260: #3c45c0;
+}

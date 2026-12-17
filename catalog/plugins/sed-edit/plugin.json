@@ -1,0 +1,11 @@
+{
+  "id": "sed-edit",
+  "name": "Sed Edit",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Classic sed-style regex substitution as a command: /sed s/old/new/flags <text> applies the substitution and returns the result. Supports s/pattern/replacement/ with i and g flags. Useful as a quick fixer or transformer.",
+  "permissions": [
+    "messages"
+  ],
+  "settings": []
+}
