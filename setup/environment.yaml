@@ -1,0 +1,18 @@
+runs-on: linux
+initialize: |
+  sudo apt-get update -qq && sudo apt-get install -y -qq gnome-keyring libsecret-tools
+  bash scripts/setup-phoenix.sh --force
+maintenance: |
+  node -v
+  test -x "$HOME/discord-phoenix/DiscordDevelopment"
+  sha256sum "$HOME/discord-phoenix/bin/discord-phoenix"
+knowledge:
+  - name: setup
+    contents: |
+      bash scripts/setup-phoenix.sh --force
+  - name: launch
+    contents: |
+      bash scripts/ensure-keyring.sh && DISPLAY=:0 XDG_RUNTIME_DIR="/run/user/$(id -u)" DBUS_SESSION_BUS_ADDRESS="unix:path=/run/user/$(id -u)/bus" nohup "$HOME/discord-phoenix/DiscordDevelopment" > /tmp/discord-phoenix.log 2>&1 &
+  - name: stop
+    contents: |
+      pkill -f 'discord-phoenix/bin/discord-phoenix' || true

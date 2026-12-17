@@ -1,0 +1,25 @@
+{
+  "id": "link-cleaner",
+  "name": "Link Cleaner",
+  "version": "1.1.0",
+  "entry": "index.js",
+  "description": "Removes common tracking parameters from links before messages or edits leave the client.",
+  "hooks": ["http"],
+  "permissions": ["messages", "storage"],
+  "settings": [
+    {
+      "key": "enabled",
+      "name": "Clean Outgoing Links",
+      "description": "Rewrite outgoing message text with tracking parameters removed.",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "extraParams",
+      "name": "Extra Parameters",
+      "description": "Comma-separated extra query parameter names to remove.",
+      "type": "string",
+      "default": ""
+    }
+  ]
+}

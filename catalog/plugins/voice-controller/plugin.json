@@ -1,0 +1,39 @@
+{
+  "id": "voice-controller",
+  "name": "Voice Controller",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Force voice privacy flags or suppress outgoing voice state updates.",
+  "hooks": ["gateway"],
+  "permissions": ["gateway-send"],
+  "settings": [
+    {
+      "key": "forceMute",
+      "name": "Force Microphone Mute",
+      "description": "Rewrite every outgoing voice state update so your microphone reports muted.",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "forceDeafen",
+      "name": "Force Deafen",
+      "description": "Rewrite every outgoing voice state update so you report deafened.",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "disableVideo",
+      "name": "Disable Video Flag",
+      "description": "Clear the video flag in outgoing voice state updates.",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "dropUpdates",
+      "name": "Drop Voice Updates",
+      "description": "Do not send voice state updates at all. This can prevent joining or leaving voice channels and is intended for advanced use.",
+      "type": "boolean",
+      "default": false
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "embed-control",
+  "name": "Embed Control",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Hide inbound embeds, attachments, or embed-only messages before they reach the client message store.",
+  "hooks": ["gateway"],
+  "permissions": ["gateway", "storage"],
+  "settings": [
+    {
+      "key": "stripEmbeds",
+      "name": "Strip Embeds",
+      "description": "Remove embed objects while keeping the text of the original message visible.",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "stripAttachments",
+      "name": "Strip Attachments",
+      "description": "Remove attachment metadata from inbound messages without hiding the message text.",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "dropEmbedOnly",
+      "name": "Drop Embed-Only Messages",
+      "description": "Hide messages that have no text after embeds and attachments are removed.",
+      "type": "boolean",
+      "default": false
+    }
+  ]
+}

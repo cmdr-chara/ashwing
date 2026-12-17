@@ -1,0 +1,11 @@
+{
+  "id": "text-stats",
+  "name": "Text Statistics",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "/count gives character, word, line and byte statistics for any text; /wc alias included. Local analysis only.",
+  "permissions": [
+    "messages"
+  ],
+  "settings": []
+}

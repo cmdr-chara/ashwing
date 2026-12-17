@@ -1,0 +1,16 @@
+[package]
+name = "phoenix-patcher-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "phoenix-patcher-gui"
+path = "src/main.rs"
+
+[dependencies]
+gpui-kit = "0.13"
+phoenix-elf-scanner = { path = "../elf-scanner" }
+phoenix-plugin-runtime = { path = "../plugin-runtime" }
+serde = { workspace = true }
+serde_json = { workspace = true }

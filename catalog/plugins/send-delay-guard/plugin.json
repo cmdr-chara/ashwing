@@ -1,0 +1,25 @@
+{
+  "id": "send-delay-guard",
+  "name": "Send Delay Guard",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Blocks accidental rapid-fire or duplicate messages in the same channel.",
+  "hooks": ["http"],
+  "permissions": ["messages", "storage"],
+  "settings": [
+    {
+      "key": "minimumSeconds",
+      "name": "Minimum Seconds Between Sends",
+      "description": "Reject another message in the same channel inside this interval; 0 disables the interval check.",
+      "type": "number",
+      "default": 0
+    },
+    {
+      "key": "duplicateSeconds",
+      "name": "Duplicate Window Seconds",
+      "description": "Reject identical message text in the same channel inside this interval; 0 disables duplicate detection.",
+      "type": "number",
+      "default": 10
+    }
+  ]
+}

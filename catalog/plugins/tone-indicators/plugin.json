@@ -1,0 +1,11 @@
+{
+  "id": "tone-indicators",
+  "name": "Tone Indicators",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Tone indicator utilities: /tone lists all common indicators (/s /j /hj /srs /gen…), /tone <tag> explains one, /tonify <text> <tag> appends an indicator to your text. Pure text utilities.",
+  "permissions": [
+    "messages"
+  ],
+  "settings": []
+}

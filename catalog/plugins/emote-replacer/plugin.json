@@ -1,0 +1,34 @@
+{
+  "id": "emote-replacer",
+  "name": "Emote Replacer",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Replaces classic text emoticons like :) and <3 with their Unicode equivalents as you send messages.",
+  "permissions": [
+    "discord",
+    "storage"
+  ],
+  "settings": [
+    {
+      "key": "enabled",
+      "name": "Enable Replacements",
+      "description": "Rewrite emoticons in outgoing messages.",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "replaceHearts",
+      "name": "Replace Hearts",
+      "description": "Rewrite <3 into a heart emoji.",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "extraEmotes",
+      "name": "Extra Emotes",
+      "description": "Comma-separated extra mappings in the form ascii=emoji, e.g. :shrug:=🤷",
+      "type": "string",
+      "default": ""
+    }
+  ]
+}

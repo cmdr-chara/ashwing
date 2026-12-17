@@ -1,0 +1,22 @@
+{
+  "id": "export-chat",
+  "name": "Export Chat",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Export the recent messages of the current channel to your clipboard in markdown or plain text: /export 50 copies the last 50 locally-known messages. Reads only what is already in the client's local message store — no server requests, nothing uploaded.",
+  "permissions": [
+    "messages"
+  ],
+  "settings": [
+    {
+      "key": "format",
+      "type": "select",
+      "title": "Export format",
+      "options": [
+        { "value": "markdown", "label": "Markdown" },
+        { "value": "plain", "label": "Plain text" }
+      ],
+      "default": "markdown"
+    }
+  ]
+}
