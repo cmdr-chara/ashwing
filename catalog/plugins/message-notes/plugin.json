@@ -1,0 +1,12 @@
+{
+  "id": "message-notes",
+  "name": "Message Notes",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Attach private local notes to message IDs via /note commands: /note add, /note show, /note list, /note del. Notes live only in local plugin storage — nothing is sent anywhere.",
+  "permissions": [
+    "messages",
+    "storage"
+  ],
+  "settings": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "streaks",
+  "name": "Streaks",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Personal habit streaks tracked locally: /streak did <name> marks a daily habit done, /streak shows your current streaks with fire counts. Data lives in plugin storage only.",
+  "permissions": [
+    "messages",
+    "storage"
+  ],
+  "settings": []
+}

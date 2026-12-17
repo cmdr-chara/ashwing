@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="200" viewBox="0 0 960 200" role="img" aria-labelledby="title">
+  <title id="title">Ashwing - First light</title>
+  <defs>
+    <linearGradient id="night" x2="0.9" y2="0.6">
+      <stop stop-color="#19172c"/><stop offset=".5" stop-color="#33203b"/><stop offset="1" stop-color="#632543"/>
+    </linearGradient>
+    <radialGradient id="horizon" gradientUnits="userSpaceOnUse" cx="673" cy="136" r="418" gradientTransform="translate(0 74.8) scale(1 .45)">
+      <stop stop-color="#fff19e"/><stop offset=".22" stop-color="#ffb361"/><stop offset=".52" stop-color="#e05646"/><stop offset=".81" stop-color="#a5334a" stop-opacity=".5"/><stop offset="1" stop-color="#932345" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fffde3"/><stop offset="1" stop-color="#ffda77"/>
+    </linearGradient>
+    <linearGradient id="wing" x1=".2" y1="1" x2=".55" y2="0">
+      <stop stop-color="#8f143e"/><stop offset=".48" stop-color="#ff412a"/><stop offset=".8" stop-color="#ff8529"/><stop offset="1" stop-color="#ffdf77"/>
+    </linearGradient>
+    <linearGradient id="plume" x1=".05" y1=".6" x2="1" y2=".2">
+      <stop stop-color="#ffdf77"/><stop offset=".38" stop-color="#ff8625"/><stop offset=".72" stop-color="#ff462b"/><stop offset="1" stop-color="#db1d46"/>
+    </linearGradient>
+    <linearGradient id="silk" x1=".2" y1=".3" x2=".9" y2="1">
+      <stop stop-color="#fffcc1"/><stop offset=".5" stop-color="#ffbc44"/><stop offset="1" stop-color="#ff4e25"/>
+    </linearGradient>
+    <linearGradient id="veil">
+      <stop stop-color="#1f1b30"/><stop offset=".22" stop-color="#241c32" stop-opacity=".93"/><stop offset=".56" stop-color="#271634" stop-opacity="0"/>
+    </linearGradient>
+    <path id="star" d="M0-7Q.4-.5 5 0Q.4.5 0 7Q-.4.5-5 0Q-.4-.5 0-7" fill="#fff6c8"/>
+  </defs>
+  <!-- A strip of coast below the rising sun. -->
+  <path fill="url(#night)" d="M0 0H960V200H0Z"/>
+  <path fill="url(#horizon)" d="M0 0H960V200H0Z"/>
+  <g fill="none" stroke="#ffcc88">
+    <circle cx="657" cy="96" r="82" opacity=".55"/>
+    <circle cx="657" cy="96" r="87" opacity=".4" stroke-width=".6"/>
+    <circle cx="657" cy="96" r="112" opacity=".23"/>
+    <circle cx="657" cy="96" r="152" opacity=".18" stroke-width=".6"/>
+  </g>
+  <circle cx="657" cy="96" r="72" fill="url(#sun)"/>
+  <g fill="#ffdea1" opacity=".6">
+    <path d="M448 85Q490 79 511 81L535 78L554 79L571 76L596 76L640 81L563 82L545 85Z"/>
+    <path d="M502 95L531 90L551 92L566 89L617 91L570 93Z"/>
+    <path d="M779 118L829 115L860 106L868 108L897 100L920 102L960 91V105L937 108L915 111L850 118Z"/>
+    <path d="M405 133L451 127L480 128L515 121L598 124L561 126L535 132Z"/>
+  </g>
+  <path fill="#be4850" opacity=".65" d="M0 140L449 112L512 139L535 131L573 143L600 138L619 147L631 143L651 151L710 146L732 138L759 142L824 121L847 125L903 98L928 101L960 86V200H0Z"/>
+  <path fill="#7c2b48" d="M382 100L456 116L476 130L505 135L555 151L583 151L614 159L656 162L697 156L723 160L815 130L856 138L890 127L912 129L960 104V200H378Z"/>
+  <path fill="#ec7853" d="M440 164H851L717 187H543Z"/>
+  <path fill="#ffd472" d="M575 164H699L670 166H628L646 168L688 169L654 171L670 173L603 175L624 171L577 170L630 167Z"/>
+  <path fill="#4c2341" d="M0 98L281 101L350 137L421 119L469 146L492 148L538 161L579 165L610 171L516 173L552 180L664 178L753 169L779 153L826 150L864 136L895 140L960 109V200H0Z"/>
+  <path fill="#291c34" d="M0 101L342 134L392 129L427 151L465 158L484 169L559 183L613 189L671 187L766 168L802 167L848 156L960 128V200H0Z"/>
+  <path fill="#17162a" d="M0 172L272 160L365 175L473 176L575 200H0ZM657 200Q741 163 805 179Q901 153 960 134V200Z"/>
+  <path fill="url(#veil)" d="M0 0H960V200H0Z"/>
+  <!-- Far wing and crest. -->
+  <path fill="#691637" d="M705 121Q667 100 651 62Q622 59 593 36Q609 41 621 41Q589 28 565 6Q595 20 616 22Q581 7 566-15H650Q671 19 699 37Q724 54 730 92Z"/>
+  <path fill="url(#wing)" d="M713 91Q703 62 667 47Q611 23 585-13H645Q655 14 695 41Q711 55 713 91M664 50Q604 40 570 9Q603 27 622 26Q635 39 664 50M656 57Q618 53 599 39L635 48Z"/>
+  <path fill="#ffdc63" d="M708 66Q701 50 687 42Q653 18 641-10H631Q652 25 680 41Q698 50 708 66M660 44Q614 22 599-6L609-9Q623 21 660 44"/>
+  <!-- The trailing feathers weave over the water. -->
+  <path fill="#9b183f" d="M730 117Q831 112 849 146Q888 188 960 155Q907 214 848 186L878 206H824Q789 167 756 168L689 139Z"/>
+  <path fill="url(#plume)" d="M714 114Q773 138 827 138C888 138 899 175 971 116Q929 172 879 158C834 143 784 181 714 114"/>
+  <path fill="url(#wing)" d="M718 129C845 112 850 221 954 164C909 213 851 193 816 171Q840 187 841 208H798Q803 171 718 129"/>
+  <path fill="#ffa92f" d="M768 135C833 127 873 200 940 175C876 215 834 141 768 135M834 140Q909 163 946 139Q921 168 875 154Z"/>
+  <path fill="#ffe083" d="M749 149Q837 172 836 210H822Q824 178 749 149M855 168Q893 190 921 181Q893 194 855 168"/>
+  <path fill="#fa4635" d="M922 190Q942 189 960 165L960 174Q946 187 922 190M760 166Q787 176 790 200H778Q779 179 760 166"/>
+  <!-- Folded shoulder and the long primary feathers of the near wing. -->
+  <path fill="#511332" d="M680 111C713 54 736 41 802 34Q869 27 933-18L961-18Q939 12 882 41Q916 32 945 15Q917 49 866 64Q897 61 925 47Q895 74 845 85Q875 84 892 78Q856 100 817 102L850 105Q820 118 784 117L798 125L740 121Z"/>
+  <path fill="url(#wing)" d="M689 110Q709 50 779 39Q893 24 929-15H950Q891 47 777 56Q729 59 689 110"/>
+  <path fill="url(#wing)" d="M725 90C779 39 854 82 942 17Q889 74 805 77Q763 78 725 90M761 91C822 72 865 83 923 48Q878 87 814 91L848 87Z"/>
+  <path fill="#ed382d" d="M777 98C803 90 863 95 890 79Q850 103 796 100L839 106Q815 116 772 108L795 121Q752 116 740 102Z"/>
+  <path fill="#ffb136" d="M731 91C772 59 848 72 898 42C844 78 777 64 731 91M768 90Q876 79 899 64Q865 87 768 90M805 98Q846 94 858 91Q838 98 805 98"/>
+  <path fill="#fff6af" d="M691 105Q715 48 783 38Q878 25 918-5L928-5C837 63 751 13 691 105"/>
+  <path fill="#7a143a" d="M686 103Q712 75 743 72L724 80C750 76 776 80 797 72Q784 86 749 90L782 93L750 100L775 108L738 109L773 126Q722 133 686 103"/>
+  <path fill="url(#plume)" d="M682 116Q708 55 777 52Q745 55 728 75L757 66L735 82L771 81L735 94L754 99L717 102L744 114L705 111Z"/>
+  <!-- White-hot breast, dark eye mask and hooked bill. -->
+  <path fill="#641434" d="M616 101Q614 84 633 81Q638 71 657 68Q682 65 698 56L680 74L700 70L680 84Q698 97 727 108L771 133L807 142L767 148L779 155L744 150L774 171L744 164Q693 154 674 137Q661 125 655 104Q648 91 636 92L625 92Z"/>
+  <path fill="url(#plume)" d="M623 87Q633 83 640 74Q648 67 669 67Q692 65 708 48Q698 67 670 77Q685 79 701 69Q690 84 668 87L682 90L670 92Q693 113 733 117L715 119L748 135L724 132Q747 148 762 156Q703 149 675 128Q666 121 660 107Q650 83 623 87"/>
+  <path fill="#f84c29" d="M634 80Q649 61 663 58Q671 55 680 42Q677 58 659 64L644 75Z"/>
+  <path fill="#fff4af" d="M625 86Q640 66 662 67Q689 66 700 58Q682 73 660 73L647 78L656 79Q649 86 625 86"/>
+  <path fill="#61132d" d="M624 86L655 78L647 87Q633 87 628 90L617 99Q616 90 624 86"/>
+  <path fill="#fffbd6" d="M635 85L646 81Q642 88 635 85M627 87L619 95Q622 88 627 87"/>
+  <path fill="url(#silk)" d="M630 90Q650 80 663 95Q678 123 705 129L685 126Q719 148 757 153Q686 145 669 129L673 139Q658 124 654 107Q649 91 630 90"/>
+  <path fill="#fffad2" d="M631 90Q651 86 656 105Q662 122 674 134Q660 126 651 105Q648 94 631 90M659 110Q667 122 690 134Q672 129 659 110"/>
+  <path fill="#ffb537" d="M703 100Q713 80 741 75Q722 82 703 100M714 103Q733 107 756 123Q732 115 714 103M697 114L722 125L706 122Z"/>
+  <!-- Floating embers, kept clear of the text on the left. -->
+  <g fill="#ffae65">
+    <path d="M448 117Q466 122 486 102Q476 119 448 117M529 56Q515 45 499 48Q523 42 529 56M873 127Q878 115 903 114Q884 117 873 127"/>
+    <path d="M405 87l13-5-7 6ZM574 157l9-8-2 6ZM807 24l12-10-4 8ZM934 92l15-10-6 7ZM502 173l8-5-3 5Z"/>
+    <circle cx="380" cy="40" r="1.2"/><circle cx="457" cy="61" r="1.6"/><circle cx="411" cy="153" r="1.1"/>
+    <circle cx="526" cy="140" r="1.6"/><circle cx="552" cy="37" r="1.3"/><circle cx="874" cy="110" r="1.2"/>
+  </g>
+  <use href="#star" x="476" y="33"/><use href="#star" x="554" y="111"/>
+  <use href="#star" x="740" y="23"/><use href="#star" x="923" y="125"/>
+  <use href="#star" x="366" y="125"/><use href="#star" x="604" y="180"/>
+</svg>

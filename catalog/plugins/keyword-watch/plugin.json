@@ -1,0 +1,32 @@
+{
+  "id": "keyword-watch",
+  "name": "Keyword Watch",
+  "version": "1.1.0",
+  "entry": "index.js",
+  "description": "Log inbound messages matching your keywords, with optional notifications and per-keyword hit counters.",
+  "hooks": ["gateway"],
+  "permissions": ["gateway", "storage", "notifications"],
+  "settings": [
+    {
+      "key": "keywords",
+      "name": "Keywords",
+      "description": "Comma-separated words or phrases to watch for, matched case-insensitively.",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "key": "notify",
+      "name": "Notify on Matches",
+      "description": "Write matching messages to the Phoenix notification center.",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "notificationSeconds",
+      "name": "Notification Cooldown Seconds",
+      "description": "Minimum seconds between repeated notifications for the same keyword.",
+      "type": "number",
+      "default": 15
+    }
+  ]
+}

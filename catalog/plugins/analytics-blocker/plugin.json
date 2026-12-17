@@ -1,0 +1,39 @@
+{
+  "id": "analytics-blocker",
+  "name": "Analytics Blocker",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Blocks Discord science, tracking and metrics requests before they leave the client.",
+  "hooks": ["http"],
+  "permissions": ["discord", "storage"],
+  "settings": [
+    {
+      "key": "blockScience",
+      "name": "Block Science Events",
+      "description": "Drop POST requests to /science.",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "blockTrack",
+      "name": "Block Track Events",
+      "description": "Drop POST requests to /track.",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "blockMetrics",
+      "name": "Block Metrics",
+      "description": "Drop POST requests whose path contains /metrics.",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "countBlocked",
+      "name": "Count Blocked Requests",
+      "description": "Keep per-endpoint counters in plugin storage.",
+      "type": "boolean",
+      "default": true
+    }
+  ]
+}
