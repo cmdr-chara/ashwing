@@ -1,0 +1,11 @@
+{
+  "id": "color-utils",
+  "name": "Color Utilities",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Slash commands for color work: /color converts a hex/rgb color into its swatch description (hex, rgb, hsl), /randomcolor picks one, /contrast computes WCAG contrast between two colors. All local.",
+  "permissions": [
+    "messages"
+  ],
+  "settings": []
+}

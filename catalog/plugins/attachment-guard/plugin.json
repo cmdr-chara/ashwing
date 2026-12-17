@@ -1,0 +1,32 @@
+{
+  "id": "attachment-guard",
+  "name": "Attachment Guard",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Control multipart attachment uploads: block risky files or strip identifying filenames before upload.",
+  "hooks": ["http"],
+  "permissions": ["discord", "storage"],
+  "settings": [
+    {
+      "key": "blockAttachments",
+      "name": "Block Attachments",
+      "description": "Cancel message uploads that contain attachment metadata.",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "blockedExtensions",
+      "name": "Blocked Extensions",
+      "description": "Comma-separated extensions to block, for example .exe,.scr,.bat.",
+      "type": "string",
+      "default": ".exe,.scr,.bat,.com,.msi"
+    },
+    {
+      "key": "stripFilenames",
+      "name": "Strip Filenames",
+      "description": "Replace identifying attachment filenames with generic file names while preserving extensions.",
+      "type": "boolean",
+      "default": false
+    }
+  ]
+}

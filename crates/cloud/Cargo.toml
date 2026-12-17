@@ -1,0 +1,16 @@
+[package]
+name = "phoenix-cloud"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+aes-gcm = "0.10"
+phoenix-plugin-runtime = { path = "../plugin-runtime" }
+rand = "0.9"
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[target.'cfg(target_os = "macos")'.dependencies]
+security-framework = "3"

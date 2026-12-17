@@ -1,0 +1,21 @@
+{
+  "id": "translate-command",
+  "name": "Translate Command",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Adds a /translate slash command translating text with Google Translate's public endpoint, inspired by Vencord's Translate.",
+  "permissions": [
+    "http",
+    "messages",
+    "storage"
+  ],
+  "settings": [
+    {
+      "key": "defaultTarget",
+      "name": "Default Target Language",
+      "description": "ISO language code used when none is given, e.g. en, it, ja.",
+      "type": "string",
+      "default": "en"
+    }
+  ]
+}

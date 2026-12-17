@@ -1,0 +1,19 @@
+{
+  "id": "no-typing",
+  "name": "No Typing Indicator",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Suppresses outbound typing notifications: the client's typing requests are dropped before they reach the server, so others never see you typing. Toggleable in settings.",
+  "permissions": [
+    "messages",
+    "storage"
+  ],
+  "settings": [
+    {
+      "key": "enabled",
+      "type": "boolean",
+      "title": "Suppress typing indicators",
+      "default": true
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "reaction-controller",
+  "name": "Reaction Controller",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "description": "Suppress outgoing reaction requests or hide inbound reaction updates.",
+  "hooks": ["gateway"],
+  "permissions": ["gateway", "discord"],
+  "settings": [
+    {
+      "key": "blockOutgoing",
+      "name": "Block Outgoing Reactions",
+      "description": "Cancel reaction add/remove requests before they reach Discord.",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "hideIncoming",
+      "name": "Hide Incoming Reactions",
+      "description": "Drop reaction add/remove gateway events before the client renders them.",
+      "type": "boolean",
+      "default": false
+    }
+  ]
+}

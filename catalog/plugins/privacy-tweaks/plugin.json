@@ -1,0 +1,36 @@
+{
+  "id": "privacy-tweaks",
+  "name": "Privacy Tweaks",
+  "version": "1.0.1",
+  "entry": "index.js",
+  "description": "Hide typing indicators and presence noise by dropping inbound gateway events before the client sees them.",
+  "hooks": [
+    "gateway"
+  ],
+  "settings": [
+    {
+      "key": "hideTyping",
+      "name": "Hide Typing Indicators",
+      "description": "Drop typing_start events so you never see 'X is typing'.",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "hidePresence",
+      "name": "Hide Presence Updates",
+      "description": "Drop presence_update events so statuses stop changing live.",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "hideSessions",
+      "name": "Hide Session Noise",
+      "description": "Drop sessions_replace housekeeping events.",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "permissions": [
+    "gateway"
+  ]
+}
