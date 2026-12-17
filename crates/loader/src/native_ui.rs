@@ -3265,7 +3265,7 @@ fn open_path(path: PathBuf) {
 
 const STARTER_THEME: &str =
     "/* Ashwing starter theme */\n:root {\n  --background-primary: #1e1f22;\n}\n";
-const SOURCE_URL: &str = "https://github.com/cmdr-chara/phoenix-patcher";
+const SOURCE_URL: &str = "https://github.com/cmdr-chara/ashwing";
 
 /// Starts a fresh Phoenix with the same binary, arguments and environment (so the loader is
 /// preloaded again), then exits this one once the child is spawned.

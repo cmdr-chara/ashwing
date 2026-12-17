@@ -411,7 +411,7 @@ fn page_items(page: u8) -> Vec<PageItem> {
             }
             text!(macos_token_status_line(&root), 12);
             text!(
-                "Updates come from GitHub Releases on cmdr-chara/phoenix-patcher.".into(),
+                "Updates come from GitHub Releases on cmdr-chara/ashwing.".into(),
                 12,
             );
             push_action(
@@ -494,7 +494,7 @@ fn page_items(page: u8) -> Vec<PageItem> {
                 }
             }
             text!(
-                "Release notes come from GitHub Releases on cmdr-chara/phoenix-patcher.".into(),
+                "Release notes come from GitHub Releases on cmdr-chara/ashwing.".into(),
                 12,
             );
             push_action(

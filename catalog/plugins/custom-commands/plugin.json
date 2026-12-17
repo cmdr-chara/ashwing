@@ -11,7 +11,7 @@
   "settings": [
     {
       "key": "definitions",
-      "type": "text",
+      "type": "string",
       "title": "Command definitions, one per line: name=template",
       "default": "shrug=$args ¯\\_(ツ)_/¯\ntableflip=(╯°□°）╯︵ ┻━┻\nunflip=┬─┬ノ( º _ ºノ) $args"
     }

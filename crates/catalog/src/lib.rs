@@ -6,8 +6,8 @@ use std::path::{Path, PathBuf};
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
 
-pub const DEFAULT_REPO: &str = "cmdr-chara/phoenix-patcher";
-pub const DEFAULT_BRANCH: &str = "determination";
+pub const DEFAULT_REPO: &str = "cmdr-chara/ashwing";
+pub const DEFAULT_BRANCH: &str = "main";
 pub const INDEX_PATH: &str = "catalog/index.json";
 
 #[derive(Debug, Clone, Serialize, Deserialize)]

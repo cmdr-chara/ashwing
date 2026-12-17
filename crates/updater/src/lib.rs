@@ -7,7 +7,7 @@ use std::path::{Path, PathBuf};
 
 use serde::{Deserialize, Serialize};
 
-pub const RELEASE_REPO: &str = "cmdr-chara/phoenix-patcher";
+pub const RELEASE_REPO: &str = "cmdr-chara/ashwing";
 
 #[derive(Debug, thiserror::Error)]
 pub enum UpdateError {

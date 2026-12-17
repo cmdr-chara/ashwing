@@ -10,7 +10,7 @@
   "settings": [
     {
       "key": "autoReveal",
-      "type": "switch",
+      "type": "boolean",
       "title": "Reveal hidden payloads in incoming messages locally",
       "default": true
     }

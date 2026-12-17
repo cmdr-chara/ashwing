@@ -11,19 +11,19 @@
   "settings": [
     {
       "key": "signature",
-      "type": "text",
+      "type": "string",
       "title": "Signature appended to messages (empty = off)",
       "default": ""
     },
     {
       "key": "signatureSeparator",
-      "type": "text",
+      "type": "string",
       "title": "Separator before signature",
       "default": " "
     },
     {
       "key": "stripTracking",
-      "type": "switch",
+      "type": "boolean",
       "title": "Strip URL tracking parameters",
       "default": false
     },
@@ -32,10 +32,22 @@
       "type": "select",
       "title": "Force case on outgoing text",
       "options": [
-        { "value": "off", "label": "Off" },
-        { "value": "upper", "label": "UPPERCASE" },
-        { "value": "lower", "label": "lowercase" },
-        { "value": "random", "label": "rAnDoM" }
+        {
+          "value": "off",
+          "label": "Off"
+        },
+        {
+          "value": "upper",
+          "label": "UPPERCASE"
+        },
+        {
+          "value": "lower",
+          "label": "lowercase"
+        },
+        {
+          "value": "random",
+          "label": "rAnDoM"
+        }
       ],
       "default": "off"
     }

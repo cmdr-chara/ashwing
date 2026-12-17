@@ -148,7 +148,7 @@
       ],
       "sha256": {
         "index.js": "394b39651586fba34d4115dc832bc152a87ad88a8e38ec8c289a35d82d8f367c",
-        "plugin.json": "b4f83584d375f76a5eada9b5f2edac663edf920ea809b94f6d37e3a3b541e8ce"
+        "plugin.json": "8dc4e1f3645e425242564b1603aa399181f952b1b899b526b1d39caa8df4caf0"
       }
     },
     {
@@ -318,7 +318,7 @@
       ],
       "sha256": {
         "index.js": "a4b5be0b7e0efe65542984827061b363b629f61cf483407dd3eb536b1a5f80d7",
-        "plugin.json": "1585b26f281ab4708c41ca56f573ba51b4f753978039f51549616339c45dca1f"
+        "plugin.json": "30460d59a0b4ad856d7b0620a19bdde73c73aea1328fe1316f3009b91fe1da98"
       }
     },
     {
@@ -490,7 +490,7 @@
       ],
       "sha256": {
         "index.js": "66ff2bcbec6d9cbd1dca5baacaa2459c01ff308b3ff79a69e08488da0283db32",
-        "plugin.json": "d7d1cb5d69bc4d69788d9436495054ab4d59cfb2d356a91c7dbcccf4b2930de4"
+        "plugin.json": "fb2fa1b04d4a68f47ebab02987d753e08685bd43a5bece3f2a4c6ad0ab48c5bb"
       }
     },
     {
@@ -715,7 +715,7 @@
       ],
       "sha256": {
         "index.js": "d784da54e3ddcbf1a60042646cb48bff9ac92c5469b111e8a7958735207d1e24",
-        "plugin.json": "77a585af76c86f9b522eb13c120c23c2ba3adff326e26912266299b114ffa137"
+        "plugin.json": "a1e7338c34500eb6caef2d080cad41d771b4579a5d7ac451b9a14b0a502eaec8"
       }
     },
     {
@@ -844,7 +844,7 @@
       ],
       "sha256": {
         "index.js": "27e7caaeb414e28061848d21c96741f1f905f5777b984001590f4daa740a8513",
-        "plugin.json": "a6afe97280e48d1cde58fbd9bc39a91d6aa155eb1d8e8d9910f89a75e4283a67"
+        "plugin.json": "f45611113868714b170301a73ced0e9018e1bc7d9a7a1beb8b1ed780fb6215c5"
       }
     },
     {

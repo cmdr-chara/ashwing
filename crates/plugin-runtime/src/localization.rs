@@ -465,11 +465,11 @@ const EN: &[(&str, &str)] = &[
     ("updater.status", "Updater status: {detail}"),
     (
         "updater.source",
-        "Updates come from GitHub Releases on cmdr-chara/phoenix-patcher.",
+        "Updates come from GitHub Releases on cmdr-chara/ashwing.",
     ),
     (
         "changelog.source",
-        "Release notes come from GitHub Releases on cmdr-chara/phoenix-patcher.",
+        "Release notes come from GitHub Releases on cmdr-chara/ashwing.",
     ),
     ("cloud.last_sync", "Last sync: {detail}"),
     ("cloud.gist_updated", "Gist updated at {date}."),
@@ -998,11 +998,11 @@ const IT: &[(&str, &str)] = &[
     ("updater.status", "Stato updater: {detail}"),
     (
         "updater.source",
-        "Gli aggiornamenti provengono da GitHub Releases su cmdr-chara/phoenix-patcher.",
+        "Gli aggiornamenti provengono da GitHub Releases su cmdr-chara/ashwing.",
     ),
     (
         "changelog.source",
-        "Le note di release provengono da GitHub Releases su cmdr-chara/phoenix-patcher.",
+        "Le note di release provengono da GitHub Releases su cmdr-chara/ashwing.",
     ),
     ("cloud.last_sync", "Ultima sincronizzazione: {detail}"),
     ("cloud.gist_updated", "Gist aggiornato il {date}."),

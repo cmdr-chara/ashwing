@@ -10,7 +10,7 @@
   "settings": [
     {
       "key": "favoriteZones",
-      "type": "text",
+      "type": "string",
       "title": "Zones shown by bare /time, comma-separated IANA names",
       "default": "Europe/Rome,Europe/London,America/New_York,America/Los_Angeles,Asia/Tokyo,UTC"
     }
